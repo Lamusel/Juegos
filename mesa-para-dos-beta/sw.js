@@ -1,6 +1,6 @@
 const scope=self.registration.scope;
 const prefix='mesa-dos-'+scope;
-const version=prefix+'-f461e1310b32075e';
+const version=prefix+'-482d205fdd20b11d';
 const shell=['./index.html','./icon.svg','./manifest.webmanifest'];
 
 self.addEventListener('install',event=>event.waitUntil((async()=>{
